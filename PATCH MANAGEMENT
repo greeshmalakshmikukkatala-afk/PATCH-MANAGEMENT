@@ -1,0 +1,33 @@
+# Patch Management
+## Overview
+Patch Management is the process of identifying, acquiring, testing, and installing updates (patches) to software systems.
+These patches help fix security vulnerabilities, improve performance, and maintain system stability.
+## Objectives
+* Fix security vulnerabilities
+* Improve system performance
+* Ensure software reliability
+* Maintain compliance with standards
+## Types of Patches
+* **Security Patches** – Fix security issues and protect systems
+* **Bug Fixes** – Resolve errors or glitches
+* **Feature Updates** – Add new functionalities
+* **Critical Updates** – Urgent fixes for major issues
+## Patch Management Process
+1. **Identify** missing patches
+2. **Evaluate** their importance
+3. **Test** patches in a safe environment
+4. **Deploy** patches to systems
+5. **Verify** successful installation
+## Benefits
+* Enhances system security
+* Reduces cyber risks
+* Improves performance
+* Ensures compliance
+## Tools Used
+* Windows Update
+* Linux Package Managers (APT, YUM)
+* Automated Patch Management Tools
+## Conclusion
+Patch Management is essential for protecting systems from threats and ensuring smooth and secure operation.
+Regular updates help organizations stay safe and efficient.
+
